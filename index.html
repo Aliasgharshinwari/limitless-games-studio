@@ -4,123 +4,133 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Limitless Games Studio | Mobile Games</title>
-<meta name="description" content="Limitless Games Studio makes 3D adventure games for Android and iOS, including Fun Beach, Dragon Wild Battle Simulator and Pegasus Flight Simulator.">
+<meta name="description" content="Indie game studio making 3D adventure games for Android and iOS: dragons, pegasi, survival islands and more.">
 <meta property="og:title" content="Limitless Games Studio">
-<meta property="og:description" content="3D adventure games for your phone.">
-<meta property="og:image" content="https://play-lh.googleusercontent.com/388rFsB-BlDom__bQKBCILUSsX5MhCaDLCrlVM0zoNO1nwkISJ37tUhaz8awB3fcyJLnZCFex7ccNyj8JSe7vTs=w1200">
+<meta property="og:description" content="3D adventure games for Android and iOS.">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/x0znZlbKkZYstwhoD2Ntzbyd_zhMsuTlBSxmsnZwmoHQ_RedVIyfHohY5K5swnmFQwxsCB1hT3lVVQoh-w6c=w1920">
+<meta name="theme-color" content="#0f0f23">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Russo+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap top">
-  <a class="logo" href="#"><img src="favicon.svg" alt="" width="34" height="34">Limitless Games Studio</a>
-  <nav><a href="#games">Android</a><a href="#ios">iOS</a><a href="#about">Studio</a><a href="#contact">Support</a></nav>
-</header>
-<main>
-<section class="hero">
-  <div class="wrap">
-    <h1>Adventures without <span>limits</span></h1>
-    <p>Survive an island, rule the sky on a dragon, or fly a pegasus. We make 3D games for your phone.</p>
-    <a class="btn big" href="https://play.google.com/store/apps/developer?id=Limitless+Games+Studio" target="_blank" rel="noopener">See all games on Google Play</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="#top"><img src="favicon.svg" alt="" width="36" height="36"><span>Limitless<small>Games Studio</small></span></a>
+  <nav aria-label="Sections"><a href="#games">Games</a><a href="#studio">Studio</a><a href="#support">Support</a></nav>
+  <a class="btn primary cut small" href="#games"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>Play now</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><img id="hero-img" src="https://play-lh.googleusercontent.com/x0znZlbKkZYstwhoD2Ntzbyd_zhMsuTlBSxmsnZwmoHQ_RedVIyfHohY5K5swnmFQwxsCB1hT3lVVQoh-w6c=w1920" alt="" referrerpolicy="no-referrer"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10a5 5 0 015 5v1a4 4 0 01-7 2.6L13.5 14h-3L9 15.6A4 4 0 012 13v-1a5 5 0 015-5z"/><path d="M7 10v3M5.5 11.5h3"/><circle cx="16" cy="11" r=".6" fill="currentColor"/><circle cx="18" cy="13" r=".6" fill="currentColor"/></svg>Indie game studio · Android &amp; iOS</p>
+      <h1>Adventures <span>without limits</span></h1>
+      <p class="lead">Ride dragons, survive a castaway island, fly a pegasus. We build 3D action and adventure games for your phone.</p>
+      <div class="btns">
+        <a class="btn primary cut" href="https://play.google.com/store/apps/developer?id=Limitless+Games+Studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>Google Play</a>
+        <a class="btn ghost cut" href="https://apps.apple.com/lu/developer/ali-asghar/id1571944191" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>App Store</a>
+      </div>
+    </div>
+    <aside class="featured hud" aria-labelledby="feat-label">
+      <p class="label" id="feat-label">Featured game</p>
+      <h2 id="feat-name">Dragon Wild Battle Simulator</h2>
+      <p class="kind" id="feat-kind">3D dragon action RPG</p>
+      <a class="btn primary cut" id="feat-link" href="https://play.google.com/store/apps/details?id=com.LGS.DragonWild" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>Play on Google Play</a>
+      <div class="feat-pick" role="group" aria-label="Choose a featured game">
+        <button type="button" data-feature="0" aria-pressed="true" aria-label="Dragon Wild Battle Simulator"><img src="https://play-lh.googleusercontent.com/D6xOjovmdacYiZhH2FCuDvu5sbs4nI46eNhV_6AlnTMWj9BoKS3sRf_4CqX6Ho43xUrQSpWKBUJTFsV0BgPGoy0=s192" alt="" width="56" height="56" referrerpolicy="no-referrer"></button>
+        <button type="button" data-feature="1" aria-pressed="false" aria-label="Fun Beach: Island Adventure"><img src="https://play-lh.googleusercontent.com/LYab-cQI7Z97lM9PLyHluGIACGREi3lbco4OKDvh5bwSScM6fe5pIPvtMoTz6wmfufGUIQCl7Abuj2mUj8VBNA=s192" alt="" width="56" height="56" referrerpolicy="no-referrer"></button>
+        <button type="button" data-feature="2" aria-pressed="false" aria-label="Pegasus Flight Simulator"><img src="https://play-lh.googleusercontent.com/MGPzo0L_zzOniXIyTXDZoSHyTNlPPX4kBtN9YkIBlOYXEFSbxa_mJ6AGgaGQwH_JqBIz-oi9AVQEAiDd_f9Isw=s192" alt="" width="56" height="56" referrerpolicy="no-referrer"></button>
+      </div>
+    </aside>
   </div>
-  <div class="fan wrap"><a href="#fun-beach" style="--c:#ffc23d"><img src="https://play-lh.googleusercontent.com/388rFsB-BlDom__bQKBCILUSsX5MhCaDLCrlVM0zoNO1nwkISJ37tUhaz8awB3fcyJLnZCFex7ccNyj8JSe7vTs=w800" alt="Fun Beach: Island Adventure" referrerpolicy="no-referrer"><b>Fun Beach: Island Adventure</b></a><a href="#dragon-wild" style="--c:#ff6a4d"><img src="https://play-lh.googleusercontent.com/x0znZlbKkZYstwhoD2Ntzbyd_zhMsuTlBSxmsnZwmoHQ_RedVIyfHohY5K5swnmFQwxsCB1hT3lVVQoh-w6c=w800" alt="Dragon Wild Battle Simulator" referrerpolicy="no-referrer"><b>Dragon Wild Battle Simulator</b></a><a href="#pegasus" style="--c:#6fc3ff"><img src="https://play-lh.googleusercontent.com/NoaZF3zkDj5T5FttifKXG2nj5GNx3w4ZNSKKQG9qC9daKEIshPsAgVN8uQbrMSi-AVPqQSBSb0jTs9I4T3lW5mQ=w800" alt="Pegasus Flight Simulator" referrerpolicy="no-referrer"><b>Pegasus Flight Simulator</b></a></div>
 </section>
-<section id="games" class="wrap">
-  <h2>On Android</h2>
-<article class="game" id="fun-beach" style="--c:#ffc23d">
-  <div class="info">
-    <div class="title"><img src="https://play-lh.googleusercontent.com/LYab-cQI7Z97lM9PLyHluGIACGREi3lbco4OKDvh5bwSScM6fe5pIPvtMoTz6wmfufGUIQCl7Abuj2mUj8VBNA=s192" alt="" referrerpolicy="no-referrer" class="icon" width="72" height="72"><div><p class="kind">Open-world survival</p><h3>Fun Beach: Island Adventure</h3></div></div>
-    <p>Shipwrecked and alone on a vast, mysterious island. Gather resources, craft tools and weapons, build a shelter and uncover what the island is hiding.</p>
-    <ul><li>Jungles, beaches, cliffs and hidden caves</li><li>Crafting and building</li><li>Weather and day-night cycles</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.LGS.funbeach" target="_blank" rel="noopener">Get it on Google Play</a>
+
+<section id="games" class="wrap block">
+  <div class="sec-head">
+    <div><p class="eyebrow">Game library</p><h2>Select your game</h2></div>
+    <div class="filters" role="group" aria-label="Filter games by platform">
+      <button type="button" data-filter="all" aria-pressed="true">All <b>9</b></button>
+      <button type="button" data-filter="android" aria-pressed="false">Android <b>3</b></button>
+      <button type="button" data-filter="ios" aria-pressed="false">iOS <b>6</b></button>
+    </div>
   </div>
-  <div class="media">
-    <div class="shots" tabindex="0" aria-label="Fun Beach: Island Adventure screenshots"><img src="https://play-lh.googleusercontent.com/388rFsB-BlDom__bQKBCILUSsX5MhCaDLCrlVM0zoNO1nwkISJ37tUhaz8awB3fcyJLnZCFex7ccNyj8JSe7vTs=w1052" alt="Fun Beach: Island Adventure screenshot 1" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/nEfjB0D-gGmdGuyZx8kSJrBrSLuxiybB3dpcUazrLKhK5AStDi-n76Gn15Vdprc2WyazVvVYDUCJfkQUddJO5Q=w1052" alt="Fun Beach: Island Adventure screenshot 2" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/vQje_WkwNdh1IN4UFRY94I8khzCQ3wpA3hdLQbxCPLNG2VEVDWhZUKD-k9GxkI7ce0jy1o0rQlrZmbd4tjiJaQ=w1052" alt="Fun Beach: Island Adventure screenshot 3" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/GGgXNf_ahYwlXm7O6WO8k3m1Tm4s3aHuFBCfNuRdjHkMDA9FcxEWkzaRJZtuHf-38Bm7IHceuwNgIVarJIx1vc8=w1052" alt="Fun Beach: Island Adventure screenshot 4" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/8yQMObdMQ2EU9DiP6wBQm0V3GGMAX-NiWBpU6jtDNk1rubqDQq6hkqEjS6M1zEUkjNqnLkHI2Tb9n2UrAhvW9w=w1052" alt="Fun Beach: Island Adventure screenshot 5" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/gr5agfxIWdil1Ju4d5ZxDsikieb7pajMrVOXHYyjbFqRvdxVIG2T_uWMtRnoksLA1NeKWSX0cG4VwhjNMdfJog=w1052" alt="Fun Beach: Island Adventure screenshot 6" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/MYvHJzfJwhoXN_gU2lwk2DctqZP-_LjC5NrdLL2De-GXUImtVP34aPBTWkrMiAkFJwx3Xp1sfAGs1KkPrMPWRx4=w1052" alt="Fun Beach: Island Adventure screenshot 7" referrerpolicy="no-referrer" loading="lazy"></div>
-    <p class="hint">Swipe or scroll for more screenshots</p>
+  <div class="library">
+    <article class="detail hud" id="detail" aria-labelledby="d-name">
+      <div class="screen" id="d-screen">
+        <img id="d-img" src="https://play-lh.googleusercontent.com/x0znZlbKkZYstwhoD2Ntzbyd_zhMsuTlBSxmsnZwmoHQ_RedVIyfHohY5K5swnmFQwxsCB1hT3lVVQoh-w6c=w1280" alt="Dragon Wild Battle Simulator screenshot 1" referrerpolicy="no-referrer">
+        <div class="shot-nav">
+          <button type="button" data-shot="-1" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span id="d-count" aria-live="polite">1 / 3</span>
+          <button type="button" data-shot="1" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <div class="d-info">
+        <div class="d-title"><img id="d-icon" src="https://play-lh.googleusercontent.com/D6xOjovmdacYiZhH2FCuDvu5sbs4nI46eNhV_6AlnTMWj9BoKS3sRf_4CqX6Ho43xUrQSpWKBUJTFsV0BgPGoy0=s192" alt="" width="72" height="72" referrerpolicy="no-referrer">
+          <div><p class="tags"><span class="badge" id="d-plat">Android</span><span id="d-kind">3D dragon action RPG</span></p><h3 id="d-name">Dragon Wild Battle Simulator</h3></div></div>
+        <p id="d-text">Fly across vast landscapes, fight enemy dragons and recover the missing eggs. Earn coins and experience to unlock new dragons.</p>
+        <ul id="d-points"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Aerial dragon combat</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Dragons to unlock in the shop</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Egg hunts across many levels</li></ul>
+        <a class="btn primary cut" id="d-link" href="https://play.google.com/store/apps/details?id=com.LGS.DragonWild" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>Get it on Google Play</a>
+      </div>
+    </article>
+    <ul class="roster" aria-label="Games">
+      <li data-platform="android"><a class="tile" href="https://play.google.com/store/apps/details?id=com.LGS.DragonWild" target="_blank" rel="noopener" data-game="0" aria-current="true" style="--i:0">
+        <img src="https://play-lh.googleusercontent.com/D6xOjovmdacYiZhH2FCuDvu5sbs4nI46eNhV_6AlnTMWj9BoKS3sRf_4CqX6Ho43xUrQSpWKBUJTFsV0BgPGoy0=s192" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Dragon Wild Battle Simulator</b><small>Android · 3D dragon action RPG</small></span></a></li>
+      <li data-platform="android"><a class="tile" href="https://play.google.com/store/apps/details?id=com.LGS.funbeach" target="_blank" rel="noopener" data-game="1" style="--i:1">
+        <img src="https://play-lh.googleusercontent.com/LYab-cQI7Z97lM9PLyHluGIACGREi3lbco4OKDvh5bwSScM6fe5pIPvtMoTz6wmfufGUIQCl7Abuj2mUj8VBNA=s192" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Fun Beach: Island Adventure</b><small>Android · Open-world survival</small></span></a></li>
+      <li data-platform="android"><a class="tile" href="https://play.google.com/store/apps/details?id=com.LGS.PegasusFlightSimulator" target="_blank" rel="noopener" data-game="2" style="--i:2">
+        <img src="https://play-lh.googleusercontent.com/MGPzo0L_zzOniXIyTXDZoSHyTNlPPX4kBtN9YkIBlOYXEFSbxa_mJ6AGgaGQwH_JqBIz-oi9AVQEAiDd_f9Isw=s192" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Pegasus Flight Simulator</b><small>Android · Flying adventure</small></span></a></li>
+      <li data-platform="ios"><a class="tile" href="https://apps.apple.com/lu/app/id6757660750" target="_blank" rel="noopener" data-game="3" style="--i:3">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/f8/47/08f847a2-7d57-0e18-c4ea-7011230f4003/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/192x192bb.jpg" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Rogue Archer Bow Survivor</b><small>iOS · Roguelike survival</small></span></a></li>
+      <li data-platform="ios"><a class="tile" href="https://apps.apple.com/lu/app/id6465136665" target="_blank" rel="noopener" data-game="4" style="--i:4">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0a/75/b5/0a75b5af-3930-429f-6377-8815b5e858ad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Riding Horse Quest Simulator</b><small>iOS · Horse riding adventure</small></span></a></li>
+      <li data-platform="ios"><a class="tile" href="https://apps.apple.com/lu/app/id6457415650" target="_blank" rel="noopener" data-game="5" style="--i:5">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a1/62/87/a1628755-fc72-8d38-5f03-bbcb9089ace3/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Army Battle Shooting Games 3D</b><small>iOS · Third-person shooter</small></span></a></li>
+      <li data-platform="ios"><a class="tile" href="https://apps.apple.com/lu/app/id1638781370" target="_blank" rel="noopener" data-game="6" style="--i:6">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/59/88/84/59888400-52c3-575b-046f-fb33954f122d/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Wild Wolf Animals Simulator 3D</b><small>iOS · Animal RPG</small></span></a></li>
+      <li data-platform="ios"><a class="tile" href="https://apps.apple.com/lu/app/id1638762157" target="_blank" rel="noopener" data-game="7" style="--i:7">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/18/9c/1b/189c1b2c-0a56-b5d9-3edd-fe8734a11553/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Flying Real Dragon Simulator</b><small>iOS · Dragon flight action</small></span></a></li>
+      <li data-platform="ios"><a class="tile" href="https://apps.apple.com/lu/app/id1571944189" target="_blank" rel="noopener" data-game="8" style="--i:8">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/6e/8a/3a/6e8a3a61-1c33-862f-6c53-3decef8b7be9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer"><span><b>Flying Pegasus Horse</b><small>iOS · Flying adventure</small></span></a></li>
+    </ul>
   </div>
-</article>
-<article class="game" id="dragon-wild" style="--c:#ff6a4d">
-  <div class="info">
-    <div class="title"><img src="https://play-lh.googleusercontent.com/D6xOjovmdacYiZhH2FCuDvu5sbs4nI46eNhV_6AlnTMWj9BoKS3sRf_4CqX6Ho43xUrQSpWKBUJTFsV0BgPGoy0=s192" alt="" referrerpolicy="no-referrer" class="icon" width="72" height="72"><div><p class="kind">3D dragon action RPG</p><h3>Dragon Wild Battle Simulator</h3></div></div>
-    <p>Fly across vast landscapes, fight enemy dragons and recover the missing eggs. Earn coins and experience to unlock new dragons.</p>
-    <ul><li>Aerial dragon combat</li><li>Dragons to unlock</li><li>Egg hunts across many levels</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.LGS.DragonWild" target="_blank" rel="noopener">Get it on Google Play</a>
-  </div>
-  <div class="media">
-    <div class="shots" tabindex="0" aria-label="Dragon Wild Battle Simulator screenshots"><img src="https://play-lh.googleusercontent.com/x0znZlbKkZYstwhoD2Ntzbyd_zhMsuTlBSxmsnZwmoHQ_RedVIyfHohY5K5swnmFQwxsCB1hT3lVVQoh-w6c=w1052" alt="Dragon Wild Battle Simulator screenshot 1" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/JOaSj45bH0nXRNaAJA1EOtPa8WQGf5sB63nRztmjLaw6BQbj1EEVEeDbXvfQ9_B5eaAr4rirkXLfAYTQdUAc3Q=w1052" alt="Dragon Wild Battle Simulator screenshot 2" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/PZjtH1PfKGyULRueYRxeqkdHWKUhazBpVD6rpCEecmUCWvApC2q0p_h7kb0rLnZ8SSTKYNbNECt946uEZ8XUGfs=w1052" alt="Dragon Wild Battle Simulator screenshot 3" referrerpolicy="no-referrer" loading="lazy"></div>
-    <p class="hint">Swipe or scroll for more screenshots</p>
-  </div>
-</article>
-<article class="game" id="pegasus" style="--c:#6fc3ff">
-  <div class="info">
-    <div class="title"><img src="https://play-lh.googleusercontent.com/MGPzo0L_zzOniXIyTXDZoSHyTNlPPX4kBtN9YkIBlOYXEFSbxa_mJ6AGgaGQwH_JqBIz-oi9AVQEAiDd_f9Isw=s192" alt="" referrerpolicy="no-referrer" class="icon" width="72" height="72"><div><p class="kind">Flying adventure</p><h3>Pegasus Flight Simulator</h3></div></div>
-    <p>Ride and fly a winged horse. Collect checkpoints and hidden stars in the levels, or roam the open world and take on quests.</p>
-    <ul><li>Fifteen levels</li><li>Open world with quests</li><li>Swords, axes and bows</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.LGS.PegasusFlightSimulator" target="_blank" rel="noopener">Get it on Google Play</a>
-  </div>
-  <div class="media">
-    <div class="shots" tabindex="0" aria-label="Pegasus Flight Simulator screenshots"><img src="https://play-lh.googleusercontent.com/NoaZF3zkDj5T5FttifKXG2nj5GNx3w4ZNSKKQG9qC9daKEIshPsAgVN8uQbrMSi-AVPqQSBSb0jTs9I4T3lW5mQ=w1052" alt="Pegasus Flight Simulator screenshot 1" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/BIHqf8OWmh7FVJ3FL7LYiP2ArN2rARc5NRrrxdq9TowOpJzUwXx2H1RUuJ7GkbueXo0Pgdt7na0Tga9WmqXNsg=w1052" alt="Pegasus Flight Simulator screenshot 2" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/bGXyuNeKsPsKcKxMkmsCvSIc0pACaw12m5AbKNUgq4dYos-Pz4RJn1gqwPUahaq_7DxLz5YPkHsZy4yiUre4iw=w1052" alt="Pegasus Flight Simulator screenshot 3" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/r5ts44ehV6ZtYLwG7PxPzbAxOnCZBn9m-rVYrSsW9By2B7yY0dgcqIzhsO2UWYw0V5_58M3B6jb7Y2DFgWjb=w1052" alt="Pegasus Flight Simulator screenshot 4" referrerpolicy="no-referrer" loading="lazy"><img src="https://play-lh.googleusercontent.com/Byewex_NqIspqEz6P9vDAAZfmcu5pbcfnyyHm5Djbvkr53HVHKD_rahegGF4tIDGI6X0HXtODiHCshCtFwhDRMA=w1052" alt="Pegasus Flight Simulator screenshot 5" referrerpolicy="no-referrer" loading="lazy"></div>
-    <p class="hint">Swipe or scroll for more screenshots</p>
-  </div>
-</article>
 </section>
-<section id="ios" class="wrap">
-  <h2>On iPhone and iPad</h2>
-  <ul class="ios">
-    <li>
-      <img class="shot" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/7f/db/d1/7fdbd119-a8ce-d53d-f9bc-a7370c50bd93/42d78b9c-766e-4b90-ac21-48b80c832943_01_iPhone_5.5-Inch_Landscape.2208x1242.20230828232304238.png/406x228bb.png" alt="Army Battle Shooting Games 3D screenshot" loading="lazy">
-      <div class="title"><img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a1/62/87/a1628755-fc72-8d38-5f03-bbcb9089ace3/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><h3>Army Battle Shooting Games 3D</h3></div>
-      <p>Offline third-person shooter across multiple battlegrounds.</p>
-      <a class="btn" href="https://apps.apple.com/lu/app/id6457415650" target="_blank" rel="noopener">View on the App Store</a>
-    </li>
-    <li>
-      <img class="shot" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/7e/4c/2b/7e4c2bfe-4c69-607d-dc3c-1c6c5b3a2990/f7c0fb1b-d398-4f63-be90-c4e1b0ec69de_01_iPhone_5.5-Inch_Landscape.2208x1242.20230902112541649.png/406x228bb.png" alt="Riding Horse Quest Simulator screenshot" loading="lazy">
-      <div class="title"><img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0a/75/b5/0a75b5af-3930-429f-6377-8815b5e858ad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><h3>Riding Horse Quest Simulator</h3></div>
-      <p>Ride through checkpoints, leap obstacles and win archery skirmishes.</p>
-      <a class="btn" href="https://apps.apple.com/lu/app/id6465136665" target="_blank" rel="noopener">View on the App Store</a>
-    </li>
-    <li>
-      <img class="shot" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/17/cc/0517cc9c-9b42-28fe-cf08-875637615a7b/01_Iphone_Portrait.1242x2688.20260111103257849.png/320x480bb.jpg" alt="Rogue Archer Bow Survivor screenshot" loading="lazy">
-      <div class="title"><img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/f8/47/08f847a2-7d57-0e18-c4ea-7011230f4003/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><h3>Rogue Archer Bow Survivor</h3></div>
-      <p>Hold off endless monster waves as a lone archer: drag to move, release to shoot.</p>
-      <a class="btn" href="https://apps.apple.com/lu/app/id6757660750" target="_blank" rel="noopener">View on the App Store</a>
-    </li>
-    <li>
-      <img class="shot" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/d1/6a/4b/d16a4b4f-8860-9a91-def1-2c507ad80c99/b70456c1-568b-4075-8903-482f4f1c0104_01_iPhone_5.5-Inch_Landscape.2208x1242.20220812075353456.png/406x228bb.png" alt="Wild Wolf Animals Simulator 3D screenshot" loading="lazy">
-      <div class="title"><img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/59/88/84/59888400-52c3-575b-046f-fb33954f122d/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><h3>Wild Wolf Animals Simulator 3D</h3></div>
-      <p>Gather a wolf clan and defend the jungle from evil wolves.</p>
-      <a class="btn" href="https://apps.apple.com/lu/app/id1638781370" target="_blank" rel="noopener">View on the App Store</a>
-    </li>
-    <li>
-      <img class="shot" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/17/cc/59/17cc59f6-22f7-9daf-9d14-255981540643/2a9260db-e8a5-445d-a38e-8e3f6120eb3f_SS01_iPhone_5.5-Inch_Landscape.2208x1242.20220810065405545.png/406x228bb.png" alt="Flying Real Dragon Simulator screenshot" loading="lazy">
-      <div class="title"><img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/18/9c/1b/189c1b2c-0a56-b5d9-3edd-fe8734a11553/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><h3>Flying Real Dragon Simulator</h3></div>
-      <p>3D dragon flying and fighting, with dragons to unlock and eggs to find.</p>
-      <a class="btn" href="https://apps.apple.com/lu/app/id1638762157" target="_blank" rel="noopener">View on the App Store</a>
-    </li>
-    <li>
-      <img class="shot" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/20/20/4c/20204c65-b226-4365-48bb-3e94088c2ab8/20669337-2f71-43f6-92eb-343cc88791d8_01_iPhone_5.5-Inch_Landscape.2208x1242.20210613184757904.png/406x228bb.png" alt="Flying Pegasus Horse screenshot" loading="lazy">
-      <div class="title"><img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/6e/8a/3a/6e8a3a61-1c33-862f-6c53-3decef8b7be9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="" width="56" height="56" loading="lazy"><h3>Flying Pegasus Horse</h3></div>
-      <p>Fly a pegasus through levels and an open world with quests.</p>
-      <a class="btn" href="https://apps.apple.com/lu/app/id1571944189" target="_blank" rel="noopener">View on the App Store</a>
-    </li>
+
+<section id="studio" class="wrap block">
+  <h2>The studio</h2>
+  <dl class="stats hud">
+    <div><dt>Titles live</dt><dd>9</dd></div>
+    <div><dt>App stores</dt><dd>2</dd></div>
+    <div><dt>First release</dt><dd>2021</dd></div>
+    <div><dt>Engine</dt><dd>Unity</dd></div>
+  </dl>
+  <ul class="perks">
+    <li class="cut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Open worlds</h3><p>Islands, jungles and skies to roam at your own pace.</p></li>
+    <li class="cut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c2-8 9-12 18-12-1 4-3 5-6 6 2 0 3 0 4-1-2 5-6 7-10 7H3z"/></svg><h3>Creatures and flight</h3><p>Dragons, pegasi, horses and wolves are at the heart of our games.</p></li>
+    <li class="cut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><h3>Built for mobile</h3><p>3D games tuned for the phone in your pocket.</p></li>
   </ul>
 </section>
-<section id="about" class="wrap about">
-  <h2>The studio</h2>
-  <p>Limitless Games Studio is an independent game studio based in Pakistan. We build mobile games in Unity, with a love for open worlds, creatures and flight.</p>
-</section>
-<section id="contact" class="wrap contact">
-  <h2>Player support</h2>
-  <p>Found a bug, lost a purchase or have an idea? Tell us the game's name and your device model.</p>
-  <a class="btn big" href="mailto:aaliasghar8@gmail.com">aaliasghar8@gmail.com</a>
+
+<section id="support" class="wrap block">
+  <div class="band hud">
+    <p class="eyebrow">Player support</p>
+    <h2>Stuck on a level? Lost a purchase?</h2>
+    <p>Email us with the game's name and your device model, and we'll help you get back in the game.</p>
+    <a class="btn primary cut" href="mailto:aaliasghar8@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>aaliasghar8@gmail.com</a>
+  </div>
 </section>
 </main>
+
 <footer class="wrap">
   <span>© 2026 Limitless Games Studio</span>
-  <span><a href="privacy.html">Privacy policy</a> · <a href="https://play.google.com/store/apps/developer?id=Limitless+Games+Studio" target="_blank" rel="noopener">Google Play</a> · <a href="https://apps.apple.com/lu/developer/ali-asghar/id1571944191" target="_blank" rel="noopener">App Store</a></span>
+  <span><a href="privacy.html">Privacy policy</a><a href="https://play.google.com/store/apps/developer?id=Limitless+Games+Studio" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/lu/developer/ali-asghar/id1571944191" target="_blank" rel="noopener">App Store</a></span>
 </footer>
+
+<script type="application/json" id="game-data">[{"name":"Dragon Wild Battle Simulator","kind":"3D dragon action RPG","text":"Fly across vast landscapes, fight enemy dragons and recover the missing eggs. Earn coins and experience to unlock new dragons.","points":["Aerial dragon combat","Dragons to unlock in the shop","Egg hunts across many levels"],"url":"https://play.google.com/store/apps/details?id=com.LGS.DragonWild","icon":"https://play-lh.googleusercontent.com/D6xOjovmdacYiZhH2FCuDvu5sbs4nI46eNhV_6AlnTMWj9BoKS3sRf_4CqX6Ho43xUrQSpWKBUJTFsV0BgPGoy0=s192","shots":["https://play-lh.googleusercontent.com/x0znZlbKkZYstwhoD2Ntzbyd_zhMsuTlBSxmsnZwmoHQ_RedVIyfHohY5K5swnmFQwxsCB1hT3lVVQoh-w6c=w1280","https://play-lh.googleusercontent.com/JOaSj45bH0nXRNaAJA1EOtPa8WQGf5sB63nRztmjLaw6BQbj1EEVEeDbXvfQ9_B5eaAr4rirkXLfAYTQdUAc3Q=w1280","https://play-lh.googleusercontent.com/PZjtH1PfKGyULRueYRxeqkdHWKUhazBpVD6rpCEecmUCWvApC2q0p_h7kb0rLnZ8SSTKYNbNECt946uEZ8XUGfs=w1280"],"tall":false,"platform":"android","hero":"https://play-lh.googleusercontent.com/x0znZlbKkZYstwhoD2Ntzbyd_zhMsuTlBSxmsnZwmoHQ_RedVIyfHohY5K5swnmFQwxsCB1hT3lVVQoh-w6c=w1920"},{"name":"Fun Beach: Island Adventure","kind":"Open-world survival","text":"Shipwrecked and alone on a vast, mysterious island. Gather resources, craft tools and weapons, build a shelter and uncover what the island is hiding.","points":["Jungles, beaches, cliffs and hidden caves","Crafting and building","Weather and day-night cycles"],"url":"https://play.google.com/store/apps/details?id=com.LGS.funbeach","icon":"https://play-lh.googleusercontent.com/LYab-cQI7Z97lM9PLyHluGIACGREi3lbco4OKDvh5bwSScM6fe5pIPvtMoTz6wmfufGUIQCl7Abuj2mUj8VBNA=s192","shots":["https://play-lh.googleusercontent.com/388rFsB-BlDom__bQKBCILUSsX5MhCaDLCrlVM0zoNO1nwkISJ37tUhaz8awB3fcyJLnZCFex7ccNyj8JSe7vTs=w1280","https://play-lh.googleusercontent.com/nEfjB0D-gGmdGuyZx8kSJrBrSLuxiybB3dpcUazrLKhK5AStDi-n76Gn15Vdprc2WyazVvVYDUCJfkQUddJO5Q=w1280","https://play-lh.googleusercontent.com/vQje_WkwNdh1IN4UFRY94I8khzCQ3wpA3hdLQbxCPLNG2VEVDWhZUKD-k9GxkI7ce0jy1o0rQlrZmbd4tjiJaQ=w1280","https://play-lh.googleusercontent.com/GGgXNf_ahYwlXm7O6WO8k3m1Tm4s3aHuFBCfNuRdjHkMDA9FcxEWkzaRJZtuHf-38Bm7IHceuwNgIVarJIx1vc8=w1280","https://play-lh.googleusercontent.com/8yQMObdMQ2EU9DiP6wBQm0V3GGMAX-NiWBpU6jtDNk1rubqDQq6hkqEjS6M1zEUkjNqnLkHI2Tb9n2UrAhvW9w=w1280","https://play-lh.googleusercontent.com/gr5agfxIWdil1Ju4d5ZxDsikieb7pajMrVOXHYyjbFqRvdxVIG2T_uWMtRnoksLA1NeKWSX0cG4VwhjNMdfJog=w1280","https://play-lh.googleusercontent.com/MYvHJzfJwhoXN_gU2lwk2DctqZP-_LjC5NrdLL2De-GXUImtVP34aPBTWkrMiAkFJwx3Xp1sfAGs1KkPrMPWRx4=w1280"],"tall":false,"platform":"android","hero":"https://play-lh.googleusercontent.com/388rFsB-BlDom__bQKBCILUSsX5MhCaDLCrlVM0zoNO1nwkISJ37tUhaz8awB3fcyJLnZCFex7ccNyj8JSe7vTs=w1920"},{"name":"Pegasus Flight Simulator","kind":"Flying adventure","text":"Ride and fly a winged horse. Collect checkpoints and hidden stars in fifteen levels, or roam the open world and take on quests.","points":["Fifteen levels","Open world with quests","Swords, axes and bows"],"url":"https://play.google.com/store/apps/details?id=com.LGS.PegasusFlightSimulator","icon":"https://play-lh.googleusercontent.com/MGPzo0L_zzOniXIyTXDZoSHyTNlPPX4kBtN9YkIBlOYXEFSbxa_mJ6AGgaGQwH_JqBIz-oi9AVQEAiDd_f9Isw=s192","shots":["https://play-lh.googleusercontent.com/NoaZF3zkDj5T5FttifKXG2nj5GNx3w4ZNSKKQG9qC9daKEIshPsAgVN8uQbrMSi-AVPqQSBSb0jTs9I4T3lW5mQ=w1280","https://play-lh.googleusercontent.com/BIHqf8OWmh7FVJ3FL7LYiP2ArN2rARc5NRrrxdq9TowOpJzUwXx2H1RUuJ7GkbueXo0Pgdt7na0Tga9WmqXNsg=w1280","https://play-lh.googleusercontent.com/bGXyuNeKsPsKcKxMkmsCvSIc0pACaw12m5AbKNUgq4dYos-Pz4RJn1gqwPUahaq_7DxLz5YPkHsZy4yiUre4iw=w1280","https://play-lh.googleusercontent.com/r5ts44ehV6ZtYLwG7PxPzbAxOnCZBn9m-rVYrSsW9By2B7yY0dgcqIzhsO2UWYw0V5_58M3B6jb7Y2DFgWjb=w1280","https://play-lh.googleusercontent.com/Byewex_NqIspqEz6P9vDAAZfmcu5pbcfnyyHm5Djbvkr53HVHKD_rahegGF4tIDGI6X0HXtODiHCshCtFwhDRMA=w1280"],"tall":false,"platform":"android","hero":"https://play-lh.googleusercontent.com/NoaZF3zkDj5T5FttifKXG2nj5GNx3w4ZNSKKQG9qC9daKEIshPsAgVN8uQbrMSi-AVPqQSBSb0jTs9I4T3lW5mQ=w1920"},{"name":"Rogue Archer Bow Survivor","kind":"Roguelike survival","text":"You are a lone archer against an endless swarm of monsters. Shoot, run, grow stronger, and come back with better gear when you fall.","points":["Drag to move, release to shoot","Endless enemy waves","Better gear on every run"],"url":"https://apps.apple.com/lu/app/id6757660750","icon":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/f8/47/08f847a2-7d57-0e18-c4ea-7011230f4003/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/192x192bb.jpg","shots":["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/17/cc/0517cc9c-9b42-28fe-cf08-875637615a7b/01_Iphone_Portrait.1242x2688.20260111103257849.png/621x1104bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/a4/83/55a4831e-12b6-173e-af7e-d57f265eeca4/01_Iphone_Portrait.1242x2688.20260111103500821.png/621x1104bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/a1/76/9ba176fe-236b-12c3-b3be-93c9f6ae8acb/01_Iphone_Portrait.1242x2688.20260111104004451.png/621x1104bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/f9/6a/74f96a38-219d-df42-a71f-0e5699d8fa3e/01_Iphone_Portrait.1242x2688.20260111104033155.png/621x1104bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/50/9a/f7509a8a-4eb1-27ad-e631-aa680b3de85b/01_Iphone_Portrait.1242x2688.20260111103914028.png/621x1104bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/b8/ce/4fb8ce64-025a-1ed8-3882-d695407dbdb5/01_Iphone_Portrait.1242x2688.20260111104058834.png/621x1104bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/78/4b/9a784b11-2ad9-3070-7a53-22469d08d829/01_Iphone_Portrait.1242x2688.20260111104121347.png/621x1104bb.jpg"],"tall":true,"platform":"ios"},{"name":"Riding Horse Quest Simulator","kind":"Horse riding adventure","text":"Ride through scenic landscapes, gather every checkpoint, leap dangerous obstacles and win archery skirmishes along the way.","points":["Checkpoint stages","Archery skirmishes","Obstacles to leap"],"url":"https://apps.apple.com/lu/app/id6465136665","icon":"https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0a/75/b5/0a75b5af-3930-429f-6377-8815b5e858ad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg","shots":["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/7e/4c/2b/7e4c2bfe-4c69-607d-dc3c-1c6c5b3a2990/f7c0fb1b-d398-4f63-be90-c4e1b0ec69de_01_iPhone_5.5-Inch_Landscape.2208x1242.20230902112541649.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6a/b3/44/6ab34423-0721-212e-bf46-567b2ec2668e/e7567599-18b6-4212-b68d-3bb7e2ab3d7e_03_iPhone_5.5-Inch_Landscape.2208x1242.20230902112541649.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/de/59/cc/de59cc2d-ebba-f8cf-b974-127c527a0f19/282fe9e6-310b-4e1a-b189-fc46f3d12995_02_iPhone_5.5-Inch_Landscape.2208x1242.20230902112541649.png/1104x621bb.jpg"],"tall":false,"platform":"ios"},{"name":"Army Battle Shooting Games 3D","kind":"Third-person shooter","text":"A heavily armed weapons expert takes back enemy-held zones, dismantles their armies and hunts down their leader.","points":["Plays offline","Multiple battlegrounds","Story-driven missions"],"url":"https://apps.apple.com/lu/app/id6457415650","icon":"https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a1/62/87/a1628755-fc72-8d38-5f03-bbcb9089ace3/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg","shots":["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/7f/db/d1/7fdbd119-a8ce-d53d-f9bc-a7370c50bd93/42d78b9c-766e-4b90-ac21-48b80c832943_01_iPhone_5.5-Inch_Landscape.2208x1242.20230828232304238.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b7/85/5c/b7855c57-726f-8c77-1ffd-74becc81fd34/a032b0be-afe8-4e6e-8147-be4a650d581f_01_iPhone_5.5-Inch_Landscape.2208x1242.20230829143449013.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/e0/c1/f1/e0c1f1c2-7bf3-4ced-7410-86cd8984a477/5d9c3488-7b3d-480b-8efe-d067c29e8d17_01_iPhone_5.5-Inch_Landscape.2208x1242.20230829192427717.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/72/5f/62/725f6294-b6f6-7eb1-5ce9-0b541671e6d1/71d03e44-3fdb-40ff-b5b1-f5b513b99d3d_01_iPhone_5.5-Inch_Landscape.2208x1242.20230829225724705.png/1104x621bb.jpg"],"tall":false,"platform":"ios"},{"name":"Wild Wolf Animals Simulator 3D","kind":"Animal RPG","text":"Explore a wild kingdom of wolves, foxes and lynxes. Gather a clan and defeat the evil wolves to bring balance back to the jungle.","points":["Wolves, foxes and lynxes","Build your own clan","Story quests"],"url":"https://apps.apple.com/lu/app/id1638781370","icon":"https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/59/88/84/59888400-52c3-575b-046f-fb33954f122d/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg","shots":["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/d1/6a/4b/d16a4b4f-8860-9a91-def1-2c507ad80c99/b70456c1-568b-4075-8903-482f4f1c0104_01_iPhone_5.5-Inch_Landscape.2208x1242.20220812075353456.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/eb/02/c3/eb02c3bb-a5e9-a0af-07a7-4b72529d614f/d41234fd-3de6-4caf-82a3-93f56d718290_01_iPhone_5.5-Inch_Landscape.2208x1242.20220812082421764.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/7a/ec/ea/7aecea91-c8bb-73f1-23a1-406121699cfb/59b4b759-6b37-4177-a429-6ffcdc00095b_01_iPhone_5.5-Inch_Landscape.2208x1242.20220812082207712.png/1104x621bb.jpg"],"tall":false,"platform":"ios"},{"name":"Flying Real Dragon Simulator","kind":"Dragon flight action","text":"Fly and fight as a 3D dragon. Unlock new dragons, keep yours fed in the arena and find the missing eggs in every level.","points":["Dragons to unlock","Arena battles","Egg hunts"],"url":"https://apps.apple.com/lu/app/id1638762157","icon":"https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/18/9c/1b/189c1b2c-0a56-b5d9-3edd-fe8734a11553/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg","shots":["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/17/cc/59/17cc59f6-22f7-9daf-9d14-255981540643/2a9260db-e8a5-445d-a38e-8e3f6120eb3f_SS01_iPhone_5.5-Inch_Landscape.2208x1242.20220810065405545.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/a2/7f/f5/a27ff599-7395-d777-2e29-e91a053e029b/de705928-c240-4681-87b5-c6c4e9df3691_SS03_iPhone_5.5-Inch_Landscape.2208x1242.20220810065405545.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/b4/08/dc/b408dc61-b9e9-fd7b-a391-2217dc6366e6/0bcabe31-fbd4-410d-823a-efdec66a301c_SS02_iPhone_5.5-Inch_Landscape.2208x1242.20220810065405545.png/1104x621bb.jpg"],"tall":false,"platform":"ios"},{"name":"Flying Pegasus Horse","kind":"Flying adventure","text":"Fly a pegasus through fifteen levels, collect checkpoints and stars, then meet characters in the open world who give you quests.","points":["Fifteen levels","Checkpoints and stars","Open world quests"],"url":"https://apps.apple.com/lu/app/id1571944189","icon":"https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/6e/8a/3a/6e8a3a61-1c33-862f-6c53-3decef8b7be9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/192x192bb.jpg","shots":["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/20/20/4c/20204c65-b226-4365-48bb-3e94088c2ab8/20669337-2f71-43f6-92eb-343cc88791d8_01_iPhone_5.5-Inch_Landscape.2208x1242.20210613184757904.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/d1/30/9b/d1309be2-97f7-d8a7-c3be-b364dff0b80e/63470bbb-78af-4adb-b50a-9317970736fe_01_iPhone_5.5-Inch_Landscape.2208x1242.20210613185026209.png/1104x621bb.jpg","https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/b2/13/8e/b2138e65-8bae-0c83-01d8-2a19fba7e783/4e2526d2-889e-4c4b-9e65-0d7ea4c2ff3d_01_iPhone_5.5-Inch_Landscape.2208x1242.20210613185249057.png/1104x621bb.jpg"],"tall":false,"platform":"ios"}]</script>
+<script src="main.js"></script>
 </body>
 </html>
