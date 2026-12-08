@@ -47,3 +47,16 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
   .fan a:nth-child(n){transform:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.ios{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:20px}
+.ios li{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px}
+.ios .shot{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.ios .title{margin:0}
+.ios .icon{border-radius:13px}
+.ios h3{font-size:21px}
+.ios p{color:var(--mute);font-size:15.5px}
+.ios .btn{margin-top:auto;text-align:center}
+.policy{max-width:760px;padding-bottom:64px}
+.policy h1{font-size:clamp(38px,7vw,56px);margin-top:32px}
+.policy h2{font-size:28px;padding-top:36px;margin-bottom:12px}
+.policy p,.policy ul{color:var(--mute);margin-bottom:12px}
+.policy ul{padding-left:22px}
